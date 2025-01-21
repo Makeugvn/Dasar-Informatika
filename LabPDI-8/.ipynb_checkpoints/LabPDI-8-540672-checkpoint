@@ -1,0 +1,218 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "<div style=\"text-align:center; markdown=1\">\n",
+    "<span style=\"font-size:12pt\">Kerja Lab PDI-8</span><br>\n",
+    "<span style=\"font-size:14pt\"><b>Praktikum Dasar Informatika</b></span><br>\n",
+    "<span style=\"font-size:12pt; color:blue\">Larik dan Grafik</span><br>\n",
+    "Semester Genap 2024/2025</div>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "#### <span style=\"color:blue\">Persiapan</span>\n",
+    "\n",
+    "1. Jika nama dokumen ini masih `LabPDI-8-888888` maka klik-lah pada nama tersebut dan gantilah bagian `888888` dengan Nomor Induk Universitas anda (NIU: 6 angka).\n",
+    "2. Jalankanlah sel di bawah ini dengan menekan kombinasi-tombol `[Ctrl-Enter]` dan jawablah dua pertanyaan terkait identitas anda."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "input('    Nama Lengkap Praktikan: ')\n",
+    "input('    No.Mhs. (NIU: 6 angka): ')\n",
+    "print()"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {
+    "collapsed": true,
+    "jupyter": {
+     "outputs_hidden": true
+    }
+   },
+   "source": [
+    "### <span style=\"color:blue\">Kerja #1: Grafik dari Nilai-nilai Fungsi &#8594; 25 poin</span>\n",
+    "\n",
+    "Dengan memanfaatkan pustaka Matplotlib dapat disusun suatu program Bahasa Python yang dapat menghasilkan grafik dari nilai-nilai suatu fungsi matematika. Langkah-langkah yang diperlukan untuk membuat grafik ini adalah\n",
+    "\n",
+    "1. Tentukan cacah (berapa banyak) titik yang diperlukan untuk menggambarkan kurva fungsi $y = f(x)$.\n",
+    "2. Tentukan batas-batas terkecil dan terbesar dari variabel independen $x$.\n",
+    "3. Hitung besar selang atau lompatan antara nilai-nilai $x$.\n",
+    "4. Hitung semua nilai variabel independen $x_i$ dan simpankan dalam bentuk larik (<i>array</i>).\n",
+    "5. Hitung semua nilai variabel dependen $y_i$ dengan menerapkan setiap nilai $x_i$ pada fungsi $f$ sesuai hubungan $y = f(x)$ dan simpankan dalam bentuk larik.\n",
+    "6. Laksanakan perintah untuk menggambarkan titik-titik pasangan kurva $(x, y)$ pada bidang grafik yang sedang dibuat.\n",
+    "7. Lengkapi berbagai dekorasi terhadap grafik yang sedang dibuat.\n",
+    "\n",
+    "Dekorasi yang dimaksud di atas termasuk judul grafik, label-label pada setiap sumbu, legenda setiap kurva, kisi-kisi grafik dan ukuran grafik yang perlu disesuaikan."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "<span style=\"color:red\">&#9881;</span> Pada sel di bawah ini, tulislah program Python <b>lengkap</b> bernama `GrafikNilaiFungsi.py` yang menggambarkan grafik dari elemen-elemen suatu larik berdasarkan perhitungan nilai-nilai dari fungsi matematika berikut ini:\n",
+    "\n",
+    "$$ h(x) = \\frac{1}{\\sqrt{2 \\, \\pi}} \\, e^{-\\frac{1}{2} \\, x^2} \\quad\\quad\\quad (1) $$\n",
+    "\n",
+    "Untuk menyusun program ini, buatlah satu larik bernama `x` yang berisikan deretan $41$ nilai $x$ yang seragam selisihnya di dalam rentang $[-4, 4]$. Setelah itu, gunakan Persamaan $(1)$ untuk membangkitkan nilai-nilai fungsi $h(x)$ dan menyimpankannya ke dalam larik lainnya bernama `h`. Kemudian, tampilkan isi masing-masing larik tersebut untuk 5 elemen pertama dan 5 elemen terakhir. Akhirnya, tampilkan kurva $h$ vs $x$ dari fungsi pada Persamaan $(1)$ dalam suatu grafik yang dilengkapi dengan dekorasinya.\n",
+    "\n",
+    "<b>Petunjuk</b>: Untuk Kerja #1 ini, gunakan pustaka `numpy` dan pustaka `matplotlib`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "### <span style=\"color:blue\">Kerja #2: Grafik dari Suatu Persamaan &#8594; 25 poin</span>\n",
+    "\n",
+    "Suatu persamaan matematika dapat menjelaskan hubungan di antara variabel-variabel yang terlibat di dalamnya. Variabel yang berubah secara teratur di antara nilai-nilai terkecil dan terbesarnya dapat disebut sebagai variabel independen. Sementara, variabel lain yang nilainya tergantung kepada variabel independen dapat disebut sebagai variabel dependen.\n",
+    "\n",
+    "Untuk menjelaskan secara rinci hubungan di antara variabel-variabel dalam suatu persamaan dapat ditempuh cara dengan menampilkan suatu tabel yang berisikan pasangan nilai-nilai variabel independen dan dependen. Namun ada cara lain yang lebih bermakna, yaitu dengan menampilkan hubungan tersebut menggunakn kurva dalam suatu grafik."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "<span style=\"color:red\">&#9881;</span> Pada sel di bawah ini, tulislah program Python <b>lengkap</b> bernama `GrafikPersamaan.py` yang menggunakan pustaka <i>Numerical Python</i> dan pustaka Matplotlib untuk menggambarkan hubungan antara variabel-variabel $y$ dan $t$ berdasarkan perhitungan Persamaan $(2)$.\n",
+    "\n",
+    "$$ y(t) = v_0 \\, t - \\frac{1}{2} \\, g \\, t^2 \\quad\\quad\\quad \\text{(2)} $$\n",
+    "\n",
+    "dengan\n",
+    "\n",
+    "- $y$ = ketinggian (m) yang telah ditempuh bola setelah dilambungkan selama waktu $t$ (s);\n",
+    "- $v_0$ = kecepatan awal lambungan bola (m/s)\n",
+    "- $g$ = percepatan gravitasi = $9.81$ (m/s$^2$)\n",
+    "\n",
+    "Untuk menyusun program ini, gunakan dua larik bernama `t` dan `y`. Dengan menggunakan suatu kalang `for` atau cara <i>vectorization</i>:\n",
+    "\n",
+    "- Isilah larik `t` dengan deretan sejumlah nilai yang seragam selisihnya di dalam rentang $[0, (2 \\, v_0)/g]$ s.\n",
+    "- Isilah larik `y` dengan nilai-nilai fungsi $y(t)$ pada Persamaan $(2)$ untuk nilai $t$ yang sesuai dalam larik pertama.\n",
+    "\n",
+    "Kemudian, tampilkan isi masing-masing larik tersebut untuk 5 elemen pertama dan 5 elemen terakhir. Akhirnya, tampilkan grafik yang berisikan satu kurva $y$ vs $t$ dari Persamaan $(2)$ dan simpankan grafik tersebut dalam satu berkas bernama `GrafikPersamaan.pdf`.\n",
+    "\n",
+    "<b>Petunjuk</b>: Sertakan berkas grafik `GrafikPersamaan.pdf` buatan anda bersama berkas ber-ekstensi: .ipynb hasil dari Kerja Lab PDI-8 ketika anda melakukan <i>submission</i> praktikum ini."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "### <span style=\"color:blue\">Kerja #3: Grafik dengan Banyak Kurva &#8594; 30 poin</span>\n",
+    "\n",
+    "Lazimnya suatu fungsi matematika atau fisika memiliki satu atau beberapa parameter. Parameter di sini adalah semacam variabel fungsi yang berubahnya jauh lebih jarang dibandingkan perubahan variabel independen.\n",
+    "\n",
+    "Seringkali, cara yang paling mudah untuk menunjukkan hubungan suatu fungsi dengan berbagai nilai parameter adalah dengan menggambarkannya sebagai beberapa kurva dalam satu grafik yang sama. Setiap kurva menggambarkan nilai-nilai fungsi ini dengan satu parameter tertentu."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {
+    "collapsed": true,
+    "jupyter": {
+     "outputs_hidden": true
+    }
+   },
+   "source": [
+    "<span style=\"color:red\">&#9881;</span> Pada sel di bawah ini, tulislah program Python <b>lengkap</b> bernama `GrafikLimaKurva.py` yang merupakan perluasan dari progam yang telah dibuat sebelumnya: `GrafikPersamaan.py`.\n",
+    "\n",
+    "Untuk menyusun program ini, manfaatkan pustaka `numpy` dan `matplotlib` dan laksanakan langkah-langkah berikut ini:\n",
+    "\n",
+    "1. Melalui papan-ketik (<i>keyboard</i>), mintalah pengguna program untuk memberikan 5 nilai kecepatan awal $v_0$ (m/s) untuk Persamaan $(2)$ di atas.\n",
+    "2. Dengan memakai fungsi `linspace()`, bentuklah lima larik bernama `t1`, `t2` hingga `t5` yang berisikan deretan sejumlah nilai yang berjarak sama di dalam rentang $[0, (2 \\, v_0)/g]$ sesuai dengan masing-masing nilai $v_0$ yang telah diberikan pengguna. \n",
+    "3. Dengan memenfaatkan suatu fungsi buatan pemrogram berdasarkan Persamaan $2$, hitunglah isi dari 5 larik bernama `y1`, `y2` hingga `y5` yang masing-masing berupa nilai dari $y(t)$ di atas. Manfaatkan cara <i>vectorization</i> dalam penbentukan kelima larik ini.\n",
+    "4. Bentuklah satu grafik baru. Di dalam grafik ini, tampilkan berturut-turut kelima kurva `y1` vs `t1`, `y2` vs `t2` dan seterusnya hingga `y5` vs `t5` dengan menggunakan 5 warna kurva yang berbeda-beda.\n",
+    "5. Lengkapilah grafik yang sudah dibuat dengan berbagai dekorasi, seperti: judul grafik, label kedua sumbu $t$ dan $y$, legenda kelima kurva, dan batas-batas nilai sumbu yang sesuai sehingga kelima kurva terlihat jelas.\n",
+    "\n",
+    "Akhirnya, simpanlah grafik yang sudah dibuat ke dalam suatu berkas bernama `GrafikLimaKurva.png`.\n",
+    "\n",
+    "<b>Petunjuk</b>: Sertakan berkas grafik `GrafikLimaKurva.png` buatan anda bersama berkas ber-ekstensi: .ipynb hasil dari Kerja Lab PDI-8 ketika anda melakukan <i>submission</i> praktikum ini."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "### <span style=\"color:blue\">Kerja #4: Grafik Konversi Suhu &#8594; 20 poin</span>\n",
+    "\n",
+    "Konversi satuan suhu dari Fahrenheit ($F$) menjadi Celsius ($C$) dapat dilakukan secara tepat dengan menggunakan rumus:\n",
+    "\n",
+    "$$ C = (F - 32) \\times \\frac{5}{9} \\quad\\quad\\quad (3) $$\n",
+    "\n",
+    "Namun, konversi ini dapat juga dilakukan secara pendekatan dengan menggunakan rumus:\n",
+    "\n",
+    "$$ C = (F - 30) \\, / \\, 2 \\quad\\quad\\quad (4) $$\n",
+    "\n",
+    "Perbedaan hasil perhitungan kedua rumus $(3)$ dan $(4)$ dapat jelas ditampilkan dengan cara menggambarkan masing-masing kurva berdasarkan kedua rumus tersebut di dalam satu grafik yang sama."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "<span style=\"color:red\">&#9881;</span> Pada sel di bawah ini, dengan memanfaatkan pustaka `numpy` dan `matplotlib`, tulislah program Python <b>lengkap</b> bernama `GrafikKonversiSuhu.py` yang membandingkan dua kurva konversi suhu dari $F$ menjadi $C$ dengan cara yang tepat [rumus $(3)$] dan cara pendekatan [rumus $(4)$]. Buatlah suhu $F$ terentang di antara nilai $-20$ derajat dan $120$ derajat. Selain menampilkan grafik dengan dua kurva tersebut, simpanlah grafik yang sudah dibuat ke dalam dua berkas bernama `GrafikKonversiSuhu.pdf` dan `GrafikKonversiSuhu.png`.\n",
+    "\n",
+    "<b>Petunjuk</b>: Sertakan kedua berkas grafik buatan anda bersama berkas ber-ekstensi: .ipynb hasil dari Kerja Lab PDI-8 ketika anda melakukan <i>submission</i> praktikum ini."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 4
+}

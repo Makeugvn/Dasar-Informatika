@@ -1,0 +1,4 @@
+Data Suhu
+---------
+
+Derajat Fahrenheit: 80.6
